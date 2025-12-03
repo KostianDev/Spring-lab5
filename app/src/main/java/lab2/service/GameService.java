@@ -10,4 +10,6 @@ public interface GameService {
     List<Game> searchGamesByTeamName(String teamName);
     Game saveGame(Game game);
     void deleteGame(Long id);
+    Game createGameWithResult(Game game, Integer homeScore, Integer awayScore);
+    void deleteGameWithResult(Long gameId);
 }
